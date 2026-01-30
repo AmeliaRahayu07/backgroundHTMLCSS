@@ -1,0 +1,16 @@
+.bgimage {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtTv0tRyKFsQWITo5Y9Ut_svDgtaDRjOomLg&s);
+    background-position: left top;
+    background-repeat: no-repeat;
+    height: 200px;
+}
+
+.gradient1 {
+    height: 100px;
+    background-image:linear-gradient(to right, red , yellow, rgb(240, 105, 127));
+}
+
+.gradient2 {
+    height: 100px;
+    background-image:linear-gradient(to bottom right, rgb(255, 0, 0) , yellow , rgb(255, 167, 255) );
+}
